@@ -1,0 +1,15 @@
+State: cart position=+0.02, cart velocity=+0.03, pole angle=-0.04, pole angular velocity=+0.01
+Decision: push left
+Coverage (best rule's absolute firing): 0.34
+Most active rules (relative weights):
+  1. R3 (weight 0.48, votes push right): IF TRUE (always applicable) THEN push right (p=1.00)
+  2. R6 (weight 0.27, votes push left): IF cart velocity is strongly negative to negative [mu=0.34] THEN push left (p=1.00)
+  3. R1 (weight 0.25, votes push left): IF pole angular velocity is strongly negative to negative [mu=0.22] THEN push left (p=1.00)
+
+State: cart position=+0.02, cart velocity=-0.17, pole angle=-0.04, pole angular velocity=+0.29
+Decision: push right
+Coverage (best rule's absolute firing): 0.39
+Most active rules (relative weights):
+  1. R3 (weight 0.65, votes push right): IF TRUE (always applicable) THEN push right (p=1.00)
+  2. R6 (weight 0.26, votes push left): IF cart velocity is strongly negative to negative [mu=0.50] THEN push left (p=1.00)
+  3. R1 (weight 0.08, votes push left): IF pole angular velocity is strongly negative to negative [mu=0.06] THEN push left (p=1.00)

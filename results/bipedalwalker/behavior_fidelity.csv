@@ -1,0 +1,5 @@
+group,sigma,student_return,teacher_return,return_gap,on_policy_agreement,action_rmse,dtw
+gaussian-nie_tan-r16-o0-bin-cb2-cov0.1,0.0,307.012,305.187,-1.824,0.814,0.161,1.828
+gaussian-nie_tan-r16-o0-bin-cb2-cov0.1,0.5,145.441,250.278,104.837,0.405,0.514,5.402
+tree-16leaves,0.0,-108.0,305.187,413.188,0.129,0.659,7.893
+tree-16leaves,0.5,-25.908,250.278,276.186,0.211,0.653,4.904

@@ -1,0 +1,30 @@
+{
+  "seed": 0,
+  "env_id": "BipedalWalker-v3",
+  "n_envs": 16,
+  "target_reward": 300.0,
+  "total_timesteps_budget": 5000000,
+  "timesteps_used": 1350000,
+  "reached_threshold": true,
+  "best_eval_mean_reward": 305.6592736,
+  "n_eval_episodes": 10,
+  "hyperparams": {
+    "n_steps": 2048,
+    "batch_size": 64,
+    "gae_lambda": 0.95,
+    "gamma": 0.999,
+    "n_epochs": 10,
+    "ent_coef": 0.0,
+    "learning_rate": 0.00025,
+    "clip_range": 0.18
+  },
+  "normalize_obs": true,
+  "best_model": "best_model.zip",
+  "train_seconds": 682.6,
+  "versions": {
+    "python": "3.9.7",
+    "torch": "2.8.0",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.1.1"
+  }
+}

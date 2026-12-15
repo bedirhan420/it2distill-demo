@@ -1,0 +1,7 @@
+# CORE ablations for the course project (everything else lives in all.yaml as optional extras).
+# Each ablation varies ONE factor, others stay at the base config.
+# Tip: run on ONE teacher with 3 student seeds first (--teacher-seeds 0 --student-seeds 0 1 2).
+ablations:
+  C1_rules_and_order:   {grid: {fuzzy.n_rules: [2, 3, 4, 6, 8, 12], fuzzy.consequent_order: [0, 1]}}   # main figure
+  C2_membership_type:   {grid: {fuzzy.membership: [gaussian, it2_uncertain_sigma, it2_uncertain_mean]}}  # T1 vs IT2 variants
+  C3_rule_initializer:  {grid: {fuzzy.initializer: [random, kmeans]}}

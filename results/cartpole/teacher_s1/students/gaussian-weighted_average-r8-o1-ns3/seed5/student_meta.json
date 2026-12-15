@@ -1,0 +1,51 @@
+{
+  "teacher_seed": 1,
+  "student_seed": 5,
+  "run_name": "gaussian-weighted_average-r8-o1-ns3",
+  "env_id": "CartPole-v1",
+  "obs_dim": 4,
+  "action_kind": "discrete",
+  "action_dim": 2,
+  "action_low": null,
+  "action_high": null,
+  "fuzzy_config": {
+    "membership": "gaussian",
+    "tnorm": "product",
+    "reducer": "weighted_average",
+    "n_rules": 8,
+    "consequent_order": 1,
+    "initializer": "kmeans",
+    "fou_init": 0.3,
+    "fou_learnable": true,
+    "binary_dims": [],
+    "consequent_bound": 0.0,
+    "max_sigma": 0.0
+  },
+  "train_config": {
+    "epochs": 200,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "loss": "auto",
+    "lambda_fou": 0.0,
+    "lambda_sparsity": 0.0,
+    "lambda_overlap": 0.0,
+    "lambda_coverage": 0.0,
+    "coverage_target": 0.3,
+    "train_noise_sigma": 3.0,
+    "patience": 20,
+    "student_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "n_rules": 8,
+  "n_parameters": 144,
+  "epochs_run": 152,
+  "best_val_loss": 0.26452650874853134,
+  "final_fou_width": 0.0,
+  "clean_test_fidelity": 0.9124966550709125
+}

@@ -1,0 +1,9 @@
+group,sigma,student_return,teacher_return,return_gap,on_policy_agreement,dtw
+gaussian-nie_tan-r6-o0-cov0.3,0.0,500.0,500.0,0.0,0.907,0.251
+gaussian-nie_tan-r6-o0-cov0.3,1.0,500.0,500.0,0.0,0.731,0.998
+gaussian-nie_tan-r6-o0-cov0.3,2.0,464.067,439.3,-24.767,0.686,2.391
+gaussian-nie_tan-r6-o0-cov0.3,3.0,200.967,172.1,-28.867,0.641,5.917
+tree-6leaves,0.0,500.0,500.0,0.0,0.861,0.408
+tree-6leaves,1.0,467.5,500.0,32.5,0.72,2.06
+tree-6leaves,2.0,318.0,439.3,121.3,0.635,5.857
+tree-6leaves,3.0,179.0,172.1,-6.9,0.61,7.845

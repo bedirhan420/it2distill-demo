@@ -1,0 +1,7 @@
+teacher,model,leaves,fidelity,return
+0,cart-6leaves,6,0.9087823504454815,498.85
+0,viper-style-6leaves,6,0.8421722528638099,500.0
+1,cart-6leaves,6,0.8959058067968959,475.2
+1,viper-style-6leaves,6,0.8259298902863259,500.0
+2,cart-6leaves,6,0.9119255209103,487.3
+2,viper-style-6leaves,6,0.8420274863307227,500.0

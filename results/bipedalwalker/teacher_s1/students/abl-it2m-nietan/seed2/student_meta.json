@@ -1,0 +1,65 @@
+{
+  "teacher_seed": 1,
+  "student_seed": 2,
+  "run_name": "abl-it2m-nietan",
+  "env_id": "BipedalWalker-v3",
+  "obs_dim": 24,
+  "action_kind": "continuous",
+  "action_dim": 4,
+  "action_low": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "action_high": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "fuzzy_config": {
+    "membership": "it2_uncertain_mean",
+    "tnorm": "product",
+    "reducer": "nie_tan",
+    "n_rules": 16,
+    "consequent_order": 0,
+    "initializer": "kmeans",
+    "fou_init": 0.3,
+    "fou_learnable": true,
+    "binary_dims": [
+      8,
+      13
+    ],
+    "consequent_bound": 2,
+    "max_sigma": 0.0
+  },
+  "train_config": {
+    "epochs": 200,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "loss": "auto",
+    "lambda_fou": 0.0,
+    "lambda_sparsity": 0.0,
+    "lambda_overlap": 0.0,
+    "lambda_coverage": 0.1,
+    "coverage_target": 0.3,
+    "train_noise_sigma": 0.0,
+    "patience": 20,
+    "student_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "n_rules": 16,
+  "n_parameters": 1280,
+  "epochs_run": 188,
+  "best_val_loss": 0.021763744806362825,
+  "final_fou_width": 1.1269627809524536,
+  "clean_test_fidelity": 0.927711500577698,
+  "rollout_clean_return": 154.4252726817383
+}

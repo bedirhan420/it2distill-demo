@@ -1,0 +1,21 @@
+{
+  "n_rules": 11,
+  "avg_antecedent_len": 3.3636363636363638,
+  "total_conditions": 37,
+  "top1_weight": 0.25103405117988586,
+  "rules_for_90pct": 6.378399848937988,
+  "mean_max_firing": 0.5023656487464905,
+  "coverage_rate_0.1": 1.0,
+  "frad": 0.16667313873767853,
+  "fsc": 0.9973049759864807,
+  "asg": 3.3657987117767334,
+  "top1_contrib_r2": 0.3184676170349121,
+  "top2_contrib_r2": 0.045251309871673584,
+  "top3_contrib_r2": 0.6422009468078613,
+  "n_rules_total": 12,
+  "n_active_rules": 11,
+  "dead_rule_ids": [
+    2
+  ],
+  "pruned_vs_full": 1.0
+}

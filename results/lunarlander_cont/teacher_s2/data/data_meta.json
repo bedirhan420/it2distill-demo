@@ -1,0 +1,93 @@
+{
+  "teacher_seed": 2,
+  "teacher_model": "results/lunarlander_cont/teacher_s2/best_model.zip",
+  "env_id": "LunarLanderContinuous-v3",
+  "obs_dim": 8,
+  "action_kind": "continuous",
+  "action_dim": 2,
+  "action_low": [
+    -1.0,
+    -1.0
+  ],
+  "action_high": [
+    1.0,
+    1.0
+  ],
+  "obs_std": [
+    0.1299622654914856,
+    0.43326738476753235,
+    0.19031046330928802,
+    0.13070812821388245,
+    0.1293826699256897,
+    0.09912696480751038,
+    0.3826160728931427,
+    0.3884320855140686
+  ],
+  "noise_dims": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "behavior_mix": {
+    "clean": 0.4,
+    "epsilon": 0.3,
+    "noisy": 0.3
+  },
+  "data_config": {
+    "n_steps": 150000,
+    "teacher_deterministic": true,
+    "behavior_mix": "mixed",
+    "collection_epsilon": 0.1,
+    "behavior_noise_sigmas": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "splits": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "save_soft_targets": true,
+    "obs_std_episodes": 30,
+    "dagger_rounds": 0
+  },
+  "split_sizes_steps": {
+    "train": 105525,
+    "val": 21427,
+    "test": 23520
+  },
+  "split_episodes": {
+    "train": 242,
+    "val": 52,
+    "test": 52
+  },
+  "has_soft_targets": false,
+  "summary": {
+    "n_steps": 150472,
+    "n_episodes": 346,
+    "per_source": {
+      "clean": {
+        "steps": 60044,
+        "episodes": 152,
+        "mean_episode_len": 395.0263157894737,
+        "state_spread_vs_clean": 1.0
+      },
+      "epsilon": {
+        "steps": 45186,
+        "episodes": 107,
+        "mean_episode_len": 422.29906542056074,
+        "state_spread_vs_clean": 1.0554693937301636
+      },
+      "noisy": {
+        "steps": 45242,
+        "episodes": 87,
+        "mean_episode_len": 520.0229885057471,
+        "state_spread_vs_clean": 0.9766585826873779
+      }
+    }
+  }
+}

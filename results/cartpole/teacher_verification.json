@@ -1,0 +1,44 @@
+{
+  "0": {
+    "model": "results/cartpole/teacher_s0/best_model.zip",
+    "n_episodes": 250,
+    "mean": 500.0,
+    "ci95": [
+      500.0,
+      500.0
+    ],
+    "std": 0.0,
+    "min": 500.0,
+    "frac_at_target": 1.0,
+    "threshold": 490.0,
+    "verdict": "PASS"
+  },
+  "1": {
+    "model": "results/cartpole/teacher_s1/best_model.zip",
+    "n_episodes": 250,
+    "mean": 500.0,
+    "ci95": [
+      500.0,
+      500.0
+    ],
+    "std": 0.0,
+    "min": 500.0,
+    "frac_at_target": 1.0,
+    "threshold": 490.0,
+    "verdict": "PASS"
+  },
+  "2": {
+    "model": "results/cartpole/teacher_s2/best_model.zip",
+    "n_episodes": 250,
+    "mean": 500.0,
+    "ci95": [
+      500.0,
+      500.0
+    ],
+    "std": 0.0,
+    "min": 500.0,
+    "frac_at_target": 1.0,
+    "threshold": 490.0,
+    "verdict": "PASS"
+  }
+}

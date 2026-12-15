@@ -1,0 +1,97 @@
+policy,sigma,eval_seed,mean_return,group,normalized_return
+teacher#0,0.0,0,248.2827642352921,teacher (PPO),1.0149323531938286
+teacher#0,0.0,1,246.80862586659168,teacher (PPO),1.0113568599874454
+teacher#0,0.0,2,231.2875445260253,teacher (PPO),0.9737107868187259
+teacher#0,0.5,0,160.06148712167897,teacher (PPO),0.8009534054399369
+teacher#0,0.5,1,145.03840341150666,teacher (PPO),0.7645152155894155
+teacher#0,0.5,2,147.46623014332718,teacher (PPO),0.770403860895861
+teacher#0,1.0,0,138.54366232261276,teacher (PPO),0.748762350638869
+teacher#0,1.0,1,132.4895754947417,teacher (PPO),0.7340782838080268
+teacher#0,1.0,2,141.4721131594782,teacher (PPO),0.755865249725384
+teacher#0,2.0,0,81.77177110683786,teacher (PPO),0.611063261011029
+teacher#0,2.0,1,54.47921939194873,teacher (PPO),0.544865721272971
+teacher#0,2.0,2,89.52053183695006,teacher (PPO),0.6298577255854966
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.0,0,247.6286386063708,gaussian-nie_tan-r16-o0-bin-cov0.1,1.0133457845297276
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.0,1,245.05448285351468,gaussian-nie_tan-r16-o0-bin-cov0.1,1.0071022211018095
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.0,2,231.02463218272237,gaussian-nie_tan-r16-o0-bin-cov0.1,0.9730730981747607
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.5,0,144.5952640573502,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7634403899258895
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.5,1,131.25703572677372,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7310887831881824
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,0.5,2,134.42354917233354,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7387690983830855
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,1.0,0,100.16668194904186,gaussian-nie_tan-r16-o0-bin-cov0.1,0.655679750307284
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,1.0,1,101.362465137582,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6585800985769662
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,1.0,2,100.08284056113146,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6554763946934201
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,2.0,0,44.719029892556954,gaussian-nie_tan-r16-o0-bin-cov0.1,0.5211925763436717
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,2.0,1,50.02330125160101,gaussian-nie_tan-r16-o0-bin-cov0.1,0.5340579807125937
+gaussian-nie_tan-r16-o0-bin-cov0.1#0,2.0,2,83.34627757867537,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6148821950493745
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.0,0,234.97786997598897,gaussian-nie_tan-r16-o0-bin-cov0.1,0.9826615975810289
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.0,1,222.90501779825362,gaussian-nie_tan-r16-o0-bin-cov0.1,0.9533791354596383
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.0,2,252.77486583871968,gaussian-nie_tan-r16-o0-bin-cov0.1,1.025827856022099
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.5,0,130.37346082545997,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7289456898910701
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.5,1,139.77643621620481,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7517524191257442
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,0.5,2,130.67961640848813,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7296882641503497
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,1.0,0,77.72076335906516,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6012376225304736
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,1.0,1,58.84639893382634,gaussian-nie_tan-r16-o0-bin-cov0.1,0.555458228132964
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,1.0,2,93.49096443366993,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6394879306445297
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,2.0,0,-75.39297727647218,gaussian-nie_tan-r16-o0-bin-cov0.1,0.22986329901369257
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,2.0,1,-62.61920759313656,gaussian-nie_tan-r16-o0-bin-cov0.1,0.2608458225626398
+gaussian-nie_tan-r16-o0-bin-cov0.1#1,2.0,2,-70.59786604479571,gaussian-nie_tan-r16-o0-bin-cov0.1,0.2414937456506827
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.0,0,246.36060085488353,gaussian-nie_tan-r16-o0-bin-cov0.1,1.0102701842589896
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.0,1,246.40411987823904,gaussian-nie_tan-r16-o0-bin-cov0.1,1.0103757387819978
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.0,2,228.55857979059184,gaussian-nie_tan-r16-o0-bin-cov0.1,0.9670917372917789
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.5,0,147.8407817073508,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7713123282426456
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.5,1,119.87736748849913,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7034876248839501
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,0.5,2,133.22116849142012,gaussian-nie_tan-r16-o0-bin-cov0.1,0.7358527480272623
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,1.0,0,111.45951231426355,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6830702850827147
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,1.0,1,73.5488565725299,gaussian-nie_tan-r16-o0-bin-cov0.1,0.5911187458431582
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,1.0,2,102.55567868340206,gaussian-nie_tan-r16-o0-bin-cov0.1,0.6614742142294913
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,2.0,0,-61.82968726453665,gaussian-nie_tan-r16-o0-bin-cov0.1,0.2627607883698854
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,2.0,1,-37.52267554389984,gaussian-nie_tan-r16-o0-bin-cov0.1,0.3217169604090318
+gaussian-nie_tan-r16-o0-bin-cov0.1#2,2.0,2,-21.417049475845054,gaussian-nie_tan-r16-o0-bin-cov0.1,0.36078083515346376
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.0,0,-593.2197665345078,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,-1.026115248446179
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.0,1,23.919861003490816,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.4707446071161768
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.0,2,-272.0644810830617,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,-0.24715951016094065
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.5,0,-295.7414961723865,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,-0.30458763793834914
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.5,1,-261.28488185873096,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,-0.22101380727953185
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,0.5,2,-557.7280166390933,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,-0.9400307170832433
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,1.0,0,-50.194275829293204,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.2909822466966637
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,1.0,1,-101.78586530396964,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.16584787560243092
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,1.0,2,-100.19573779262846,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.16970469816047568
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,2.0,0,-59.994266304990255,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.2672125652933072
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,2.0,1,21.649316971442374,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.46523744786046894
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#0,2.0,2,20.85946338347668,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.46332167373927957
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.0,0,-162.21216200663667,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.01928509836616756
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.0,1,-95.44986014962365,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.18121572971028066
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.0,2,-146.9923932246493,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.05620034393479755
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.5,0,-66.62288610196723,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.25113498020698927
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.5,1,-7.647473775562162,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.39417866633164605
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,0.5,2,-62.00882215012912,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.26232630027835935
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,1.0,0,-3.3824878456636696,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.40452330462439656
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,1.0,1,-12.679626355752722,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.38197328063246244
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,1.0,2,-26.15155578673743,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.34929738454285614
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,2.0,0,89.6040700246597,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.6300603457933219
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,2.0,1,82.14717446836485,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.6119737943756659
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#1,2.0,2,28.75004242409633,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.4824601157968155
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.0,0,-127.65848961525708,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.10309434145633808
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.0,1,-119.59813625245783,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.12264456774557171
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.0,2,-68.29850420061344,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.2470708019348481
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.5,0,15.016227233179356,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.4491490210207305
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.5,1,16.619051877637748,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.45303664022186185
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,0.5,2,-91.08475816969903,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.19180319748520103
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,1.0,0,-89.44451858179971,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.19578156588527507
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,1.0,1,-63.41523708026284,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.25891506892123656
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,1.0,2,-76.41042282566471,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.22739550513067358
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,2.0,0,92.93964211173414,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.6381507093507466
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,2.0,1,24.025591756938525,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.4710010549494907
+gaussian-nie_tan-r16-o0-bin-ns1-cov0.1#2,2.0,2,38.491392549954185,gaussian-nie_tan-r16-o0-bin-ns1-cov0.1,0.5060875662014261
+tree-16leaves-ns1#0,0.0,0,-292.0897891499899,tree-16leaves-ns1,-0.2957304954017291
+tree-16leaves-ns1#0,0.0,1,-164.96750216808613,tree-16leaves-ns1,0.01260207576956977
+tree-16leaves-ns1#0,0.0,2,-187.40406291579464,tree-16leaves-ns1,-0.041817354747494415
+tree-16leaves-ns1#0,0.5,0,-221.51389964371864,tree-16leaves-ns1,-0.12455008328982439
+tree-16leaves-ns1#0,0.5,1,-78.41426053815594,tree-16leaves-ns1,0.22253523673265152
+tree-16leaves-ns1#0,0.5,2,-154.53335370188455,tree-16leaves-ns1,0.03790989472837259
+tree-16leaves-ns1#0,1.0,0,-275.6757734361995,tree-16leaves-ns1,-0.25591862772348684
+tree-16leaves-ns1#0,1.0,1,-152.15320614062608,tree-16leaves-ns1,0.04368289515774961
+tree-16leaves-ns1#0,1.0,2,-220.37218015998332,tree-16leaves-ns1,-0.1217808654576547
+tree-16leaves-ns1#0,2.0,0,-429.6456127304021,tree-16leaves-ns1,-0.6293694014589469
+tree-16leaves-ns1#0,2.0,1,-429.1283474914465,tree-16leaves-ns1,-0.6281147849405435
+tree-16leaves-ns1#0,2.0,2,-474.9731604124433,tree-16leaves-ns1,-0.7393104641435958

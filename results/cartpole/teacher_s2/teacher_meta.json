@@ -1,0 +1,20 @@
+{
+  "seed": 2,
+  "env_id": "CartPole-v1",
+  "n_envs": 8,
+  "target_reward": 500.0,
+  "total_timesteps_budget": 300000,
+  "timesteps_used": 120000,
+  "reached_threshold": true,
+  "best_eval_mean_reward": 500.0,
+  "n_eval_episodes": 20,
+  "hyperparams": {},
+  "best_model": "best_model.zip",
+  "train_seconds": 47.4,
+  "versions": {
+    "python": "3.9.7",
+    "torch": "2.8.0",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.1.1"
+  }
+}

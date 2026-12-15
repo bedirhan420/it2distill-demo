@@ -1,0 +1,15 @@
+{
+  "n_rules": 6,
+  "avg_antecedent_len": 5.0,
+  "total_conditions": 30,
+  "top1_weight": 0.42248719930648804,
+  "rules_for_90pct": 3.9719998836517334,
+  "mean_max_firing": 0.4241567850112915,
+  "coverage_rate_0.1": 1.0,
+  "frad": 0.3047100007534027,
+  "fsc": 0.9828518629074097,
+  "asg": 3.269744873046875,
+  "top1_contrib_r2": 0.033833861351013184,
+  "top2_contrib_r2": 0.4508412480354309,
+  "top3_contrib_r2": 0.7825084924697876
+}

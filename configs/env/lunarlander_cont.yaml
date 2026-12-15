@@ -1,0 +1,30 @@
+# LunarLander with CONTINUOUS actions: [main engine throttle, lateral engine] in [-1, 1].
+# Same pipeline as the discrete variants; only the action space differs (MSE loss, R2-style fidelity).
+_base_: ../base.yaml
+name: lunarlander_cont
+env:
+  env_id: LunarLanderContinuous-v3
+  n_envs: 16
+  noise_dims: [0, 1, 2, 3, 4, 5]   # dims 6-7 are binary leg contacts
+teacher:
+  total_timesteps: 1500000
+  target_reward: 250.0
+  n_eval_episodes: 20
+  seeds: [0, 1, 2]
+  verify_episodes: 50
+  verify_eval_seeds: [100, 101, 102, 103, 104]
+  verify_min_mean: 200.0
+  hyperparams:
+    n_steps: 1024
+    batch_size: 64
+    gae_lambda: 0.98
+    gamma: 0.999
+    n_epochs: 4
+    ent_coef: 0.01
+data:
+  n_steps: 150000
+  behavior_mix: mixed
+  collection_epsilon: 0.1
+  behavior_noise_sigmas: [0.25, 0.5, 1.0]   # PLACEHOLDER: recalibrate with `make verify-teacher-noise ENV=lunarlander_cont`
+fuzzy: {n_rules: 24, binary_dims: [6, 7]}
+eval: {noise_sigmas: [0.0, 0.1, 0.25, 0.5, 1.0, 2.0, 4.0]}

@@ -1,0 +1,129 @@
+{
+  "teacher_seed": 0,
+  "teacher_model": "results/bipedalwalker/teacher_s0/best_model.zip",
+  "env_id": "BipedalWalker-v3",
+  "obs_dim": 24,
+  "action_kind": "continuous",
+  "action_dim": 4,
+  "action_low": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "action_high": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "obs_std": [
+    0.2493089735507965,
+    0.07920294255018234,
+    0.09416081011295319,
+    0.0835692435503006,
+    0.24047964811325073,
+    0.6273593306541443,
+    0.3250255882740021,
+    0.6467276215553284,
+    0.48199424147605896,
+    0.20393048226833344,
+    0.6484917998313904,
+    0.4497842490673065,
+    0.8359437584877014,
+    0.4351974427700043,
+    0.03345262259244919,
+    0.03390725702047348,
+    0.03528274595737457,
+    0.037854839116334915,
+    0.04212195426225662,
+    0.04902224242687225,
+    0.06050606444478035,
+    0.08030617982149124,
+    0.09619461745023727,
+    0.0069852243177592754
+  ],
+  "noise_dims": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "behavior_mix": {
+    "clean": 0.4,
+    "epsilon": 0.3,
+    "noisy": 0.3
+  },
+  "data_config": {
+    "n_steps": 150000,
+    "teacher_deterministic": true,
+    "behavior_mix": "mixed",
+    "collection_epsilon": 0.1,
+    "behavior_noise_sigmas": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "splits": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "save_soft_targets": true,
+    "obs_std_episodes": 30,
+    "dagger_rounds": 0
+  },
+  "split_sizes_steps": {
+    "train": 107053,
+    "val": 21808,
+    "test": 23619
+  },
+  "split_episodes": {
+    "train": 82,
+    "val": 18,
+    "test": 18
+  },
+  "has_soft_targets": false,
+  "summary": {
+    "n_steps": 152480,
+    "n_episodes": 118,
+    "per_source": {
+      "clean": {
+        "steps": 60769,
+        "episodes": 50,
+        "mean_episode_len": 1215.38,
+        "state_spread_vs_clean": 1.0
+      },
+      "epsilon": {
+        "steps": 45613,
+        "episodes": 34,
+        "mean_episode_len": 1341.5588235294117,
+        "state_spread_vs_clean": 0.9833716750144958
+      },
+      "noisy": {
+        "steps": 46098,
+        "episodes": 34,
+        "mean_episode_len": 1355.8235294117646,
+        "state_spread_vs_clean": 1.0261683464050293
+      }
+    }
+  }
+}

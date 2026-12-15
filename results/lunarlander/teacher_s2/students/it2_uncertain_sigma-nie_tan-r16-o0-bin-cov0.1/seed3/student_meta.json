@@ -1,0 +1,55 @@
+{
+  "teacher_seed": 2,
+  "student_seed": 3,
+  "run_name": "it2_uncertain_sigma-nie_tan-r16-o0-bin-cov0.1",
+  "env_id": "LunarLander-v3",
+  "obs_dim": 8,
+  "action_kind": "discrete",
+  "action_dim": 4,
+  "action_low": null,
+  "action_high": null,
+  "fuzzy_config": {
+    "membership": "it2_uncertain_sigma",
+    "tnorm": "product",
+    "reducer": "nie_tan",
+    "n_rules": 16,
+    "consequent_order": 0,
+    "initializer": "kmeans",
+    "fou_init": 0.3,
+    "fou_learnable": true,
+    "binary_dims": [
+      6,
+      7
+    ],
+    "consequent_bound": 0.0,
+    "max_sigma": 0.0
+  },
+  "train_config": {
+    "epochs": 200,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "loss": "auto",
+    "lambda_fou": 0.0,
+    "lambda_sparsity": 0.0,
+    "lambda_overlap": 0.0,
+    "lambda_coverage": 0.1,
+    "coverage_target": 0.3,
+    "train_noise_sigma": 0.0,
+    "patience": 20,
+    "student_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "n_rules": 16,
+  "n_parameters": 512,
+  "epochs_run": 195,
+  "best_val_loss": 0.16523561176230336,
+  "final_fou_width": 0.3579776883125305,
+  "clean_test_fidelity": 0.9576502159419682,
+  "rollout_clean_return": 234.7974892391243
+}

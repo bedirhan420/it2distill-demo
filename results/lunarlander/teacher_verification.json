@@ -1,0 +1,44 @@
+{
+  "0": {
+    "model": "results/lunarlander/teacher_s0/best_model.zip",
+    "n_episodes": 250,
+    "mean": 238.40895745923865,
+    "ci95": [
+      232.97702626473335,
+      243.34617110401936
+    ],
+    "std": 42.28979760382236,
+    "min": 9.571299636178765,
+    "frac_at_target": 0.428,
+    "threshold": 200.0,
+    "verdict": "PASS"
+  },
+  "1": {
+    "model": "results/lunarlander/teacher_s1/best_model.zip",
+    "n_episodes": 250,
+    "mean": 247.85306441775484,
+    "ci95": [
+      244.27474505647044,
+      251.15998234850548
+    ],
+    "std": 27.679237745472918,
+    "min": 28.36791227508587,
+    "frac_at_target": 0.492,
+    "threshold": 200.0,
+    "verdict": "PASS"
+  },
+  "2": {
+    "model": "results/lunarlander/teacher_s2/best_model.zip",
+    "n_episodes": 250,
+    "mean": 238.23116329589894,
+    "ci95": [
+      234.46694542172216,
+      241.78565889867252
+    ],
+    "std": 28.9775140322401,
+    "min": 76.95764579542428,
+    "frac_at_target": 0.384,
+    "threshold": 200.0,
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: it2distill
+Version: 0.1.0
+Summary: Distilling DRL policies into human-readable fuzzy rules (XAI), with a light noise-robustness study
+Requires-Python: >=3.9
+Requires-Dist: torch>=2.1
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Requires-Dist: pyyaml
+Requires-Dist: gymnasium[box2d]>=0.29
+Requires-Dist: stable-baselines3>=2.2
+Requires-Dist: matplotlib
+Requires-Dist: tqdm
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"

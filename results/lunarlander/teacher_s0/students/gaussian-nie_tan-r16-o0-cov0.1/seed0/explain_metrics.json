@@ -1,0 +1,19 @@
+{
+  "n_rules": 16,
+  "avg_antecedent_len": 3.5,
+  "total_conditions": 56,
+  "top1_weight": 0.4674806594848633,
+  "rules_for_90pct": 3.3624000549316406,
+  "mean_max_firing": 0.26590606570243835,
+  "coverage_rate_0.1": 0.920799970626831,
+  "frad": 0.3703473210334778,
+  "fsc": 0.9988112449645996,
+  "asg": 362.068359375,
+  "top1_rule_agreement": 0.3962000012397766,
+  "top2_rule_agreement": 0.5080000162124634,
+  "top3_rule_agreement": 0.8356000185012817,
+  "weighted_vote_agreement": 0.38999998569488525,
+  "top1_contrib_agreement": 0.5406000018119812,
+  "top2_contrib_agreement": 0.5406000018119812,
+  "top3_contrib_agreement": 0.8727999925613403
+}

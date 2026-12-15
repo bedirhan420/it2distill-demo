@@ -1,0 +1,78 @@
+{
+  "teacher_seed": 2,
+  "teacher_model": "results/cartpole/teacher_s2/best_model.zip",
+  "env_id": "CartPole-v1",
+  "obs_dim": 4,
+  "action_kind": "discrete",
+  "action_dim": 2,
+  "obs_std": [
+    0.31983041763305664,
+    0.1464821696281433,
+    0.005099383648484945,
+    0.19904829561710358
+  ],
+  "noise_dims": null,
+  "behavior_mix": {
+    "clean": 0.4,
+    "epsilon": 0.3,
+    "noisy": 0.3
+  },
+  "data_config": {
+    "n_steps": 50000,
+    "teacher_deterministic": true,
+    "behavior_mix": "mixed",
+    "collection_epsilon": 0.1,
+    "behavior_noise_sigmas": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "splits": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "save_soft_targets": true,
+    "obs_std_episodes": 30,
+    "dagger_rounds": 0
+  },
+  "split_sizes_steps": {
+    "train": 36497,
+    "val": 7087,
+    "test": 6767
+  },
+  "split_episodes": {
+    "train": 75,
+    "val": 15,
+    "test": 15
+  },
+  "has_soft_targets": true,
+  "summary": {
+    "n_steps": 50351,
+    "n_episodes": 105,
+    "per_source": {
+      "clean": {
+        "steps": 20000,
+        "episodes": 40,
+        "mean_episode_len": 500.0,
+        "state_spread_vs_clean": 1.0
+      },
+      "epsilon": {
+        "steps": 15000,
+        "episodes": 30,
+        "mean_episode_len": 500.0,
+        "state_spread_vs_clean": 1.3648453950881958
+      },
+      "noisy": {
+        "steps": 15351,
+        "episodes": 35,
+        "mean_episode_len": 438.6,
+        "state_spread_vs_clean": 3.9065279960632324
+      }
+    },
+    "action_distribution": {
+      "0": 0.4992552282973526,
+      "1": 0.5007447717026474
+    }
+  }
+}

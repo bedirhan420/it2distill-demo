@@ -1,0 +1,36 @@
+# BipedalWalker (normal terrain): 24 inputs (hull, 2 legs x [hip, knee, contact], 10 lidar), 4 continuous torques.
+# Larger than the other environments on purpose: tests whether the TSK student scales to 24 inputs.
+# PPO settings follow rl-baselines3-zoo (BipedalWalker-v3) with observation normalisation; n_envs lowered to 16.
+_base_: ../base.yaml
+name: bipedalwalker
+env:
+  env_id: BipedalWalker-v3
+  n_envs: 16
+  # dims 8 and 13 are binary leg-contact flags (no noise, sigmoid gate in the student)
+  noise_dims: [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+teacher:
+  total_timesteps: 5000000
+  target_reward: 300.0
+  n_eval_episodes: 10
+  seeds: [0, 1, 2]
+  verify_episodes: 20
+  verify_eval_seeds: [100, 101, 102, 103, 104]
+  verify_min_mean: 230.0
+  normalize_obs: true
+  eval_every: 50000          # 10 eval episodes of up to 1600 steps: evaluate every 50k training steps
+  hyperparams:
+    n_steps: 2048
+    batch_size: 64
+    gae_lambda: 0.95
+    gamma: 0.999
+    n_epochs: 10
+    ent_coef: 0.0
+    learning_rate: 0.00025
+    clip_range: 0.18
+data:
+  n_steps: 150000
+  behavior_mix: mixed
+  collection_epsilon: 0.1
+  behavior_noise_sigmas: [0.25, 0.5, 1.0]   # recalibrate with `make verify-teacher-noise ENV=bipedalwalker`
+fuzzy: {n_rules: 16, binary_dims: [8, 13]}
+eval: {noise_sigmas: [0.0, 0.1, 0.25, 0.5, 1.0, 2.0], n_episodes: 10}

@@ -1,0 +1,27 @@
+{
+  "seed": 0,
+  "env_id": "LunarLander-v3",
+  "n_envs": 16,
+  "target_reward": 250.0,
+  "total_timesteps_budget": 1500000,
+  "timesteps_used": 1073280,
+  "reached_threshold": true,
+  "best_eval_mean_reward": 252.10342440000005,
+  "n_eval_episodes": 20,
+  "hyperparams": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "gae_lambda": 0.98,
+    "gamma": 0.999,
+    "n_epochs": 4,
+    "ent_coef": 0.01
+  },
+  "best_model": "best_model.zip",
+  "train_seconds": 3375.4,
+  "versions": {
+    "python": "3.9.7",
+    "torch": "2.8.0",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.1.1"
+  }
+}

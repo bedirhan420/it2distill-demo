@@ -1,0 +1,23 @@
+State: x position=-0.00, y height=+1.40, x velocity=-0.41, y velocity=-0.37, tilt angle=+0.00, angular velocity=+0.09, left leg=+0.00, right leg=+0.00
+Decision: fire right engine (margin +12.81 over fire main engine)
+Coverage (best rule's absolute firing): 0.32
+Rules that decided it (contribution to the margin; + supports the decision, - argues against):
+  1. R13 (weight 0.44, contribution +20.60, says: fire right engine): IF x position is mostly strongly negative [mu=0.90] AND y height is mostly medium [mu=0.92] AND x velocity is mostly strongly negative [mu=0.69] AND y velocity is mostly near zero [mu=0.79] AND tilt angle is mostly strongly positive [mu=0.72] AND angular velocity is mostly strongly positive [mu=0.98] THEN fire right engine (p=1.00)
+  2. R12 (weight 0.12, contribution -6.22, says: fire main engine): IF x position is mostly near zero [mu=1.00] AND x velocity is mostly strongly positive [mu=0.14] AND y velocity is strongly negative [mu=0.90] AND tilt angle is mostly strongly positive [mu=0.98] AND angular velocity is mostly strongly negative [mu=0.77] THEN fire main engine (p=1.00)
+  3. R14 (weight 0.43, contribution -1.25, says: fire main engine): IF y velocity is strongly negative [mu=0.33] THEN fire main engine (p=0.87)
+
+State: x position=-0.02, y height=+1.37, x velocity=-0.37, y velocity=-0.45, tilt angle=+0.01, angular velocity=-0.03, left leg=+0.00, right leg=+0.00
+Decision: fire main engine (margin +1.52 over fire right engine)
+Coverage (best rule's absolute firing): 0.88
+Rules that decided it (contribution to the margin; + supports the decision, - argues against):
+  1. R13 (weight 0.15, contribution -7.26, says: fire right engine): IF x position is mostly strongly negative [mu=0.91] AND y height is mostly medium [mu=0.92] AND x velocity is mostly strongly negative [mu=0.76] AND y velocity is mostly near zero [mu=0.64] AND tilt angle is mostly strongly positive [mu=0.73] AND angular velocity is mostly strongly positive [mu=0.64] THEN fire right engine (p=1.00)
+  2. R12 (weight 0.12, contribution +6.17, says: fire main engine): IF x position is mostly near zero [mu=0.99] AND x velocity is mostly strongly positive [mu=0.18] AND y velocity is strongly negative [mu=0.90] AND tilt angle is mostly strongly positive [mu=0.98] AND angular velocity is mostly strongly negative [mu=1.00] THEN fire main engine (p=1.00)
+  3. R14 (weight 0.71, contribution +2.09, says: fire main engine): IF y velocity is strongly negative [mu=0.88] THEN fire main engine (p=0.87)
+
+State: x position=-0.08, y height=+1.22, x velocity=-0.26, y velocity=-0.19, tilt angle=-0.10, angular velocity=-0.18, left leg=+0.00, right leg=+0.00
+Decision: fire left engine (margin +12.21 over fire main engine)
+Coverage (best rule's absolute firing): 0.09  [LOW: state lies outside every rule's region; decision extrapolates from the nearest rule]
+Rules that decided it (contribution to the margin; + supports the decision, - argues against):
+  1. R5 (weight 0.51, contribution +16.20, says: fire left engine): IF x position is mostly strongly positive [mu=0.74] AND y height is mostly very high [mu=1.00] AND x velocity is mostly strongly positive [mu=0.15] AND y velocity is mostly positive [mu=0.99] AND tilt angle is mostly strongly negative [mu=0.99] AND angular velocity is mostly strongly negative [mu=0.88] AND right leg is not in contact [mu=1.00] THEN fire left engine (p=1.00)
+  2. R13 (weight 0.28, contribution -6.71, says: fire right engine): IF x position is mostly strongly negative [mu=0.97] AND y height is mostly medium [mu=0.94] AND x velocity is mostly strongly negative [mu=0.97] AND y velocity is mostly near zero [mu=1.00] AND tilt angle is mostly strongly positive [mu=0.32] AND angular velocity is mostly strongly positive [mu=0.18] THEN fire right engine (p=1.00)
+  3. R8 (weight 0.08, contribution +4.63, says: fire left engine): IF x position is mostly strongly positive [mu=0.69] AND y height is high to very high [mu=1.00] AND x velocity is mostly strongly positive [mu=0.17] AND y velocity is near zero to positive [mu=0.16] AND tilt angle is strongly negative to negative [mu=0.97] THEN fire left engine (p=1.00)

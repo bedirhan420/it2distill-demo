@@ -1,0 +1,12 @@
+{
+  "n_rules": 6,
+  "avg_antecedent_len": 3.3333333333333335,
+  "total_conditions": 20,
+  "top1_rule_agreement": 0.9466000199317932,
+  "top2_rule_agreement": 0.949999988079071,
+  "top3_rule_agreement": 0.9868000149726868,
+  "top1_weight": 0.8137504458427429,
+  "rules_for_90pct": 1.9221999645233154,
+  "mean_max_firing": 5.04428214753716e-07,
+  "coverage_rate_0.1": 0.0
+}

@@ -1,0 +1,47 @@
+{
+  "teacher_seed": 0,
+  "student_seed": 2,
+  "run_name": "gaussian-nie_tan-r2-o1-cov0.3",
+  "env_id": "CartPole-v1",
+  "obs_dim": 4,
+  "action_kind": "discrete",
+  "action_dim": 2,
+  "fuzzy_config": {
+    "membership": "gaussian",
+    "tnorm": "product",
+    "reducer": "nie_tan",
+    "n_rules": 2,
+    "consequent_order": 1,
+    "initializer": "kmeans",
+    "fou_init": 0.3,
+    "fou_learnable": true
+  },
+  "train_config": {
+    "epochs": 200,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "loss": "auto",
+    "lambda_fou": 0.0,
+    "lambda_sparsity": 0.0,
+    "lambda_overlap": 0.0,
+    "lambda_coverage": 0.3,
+    "coverage_target": 0.3,
+    "train_noise_sigma": 0.0,
+    "patience": 20,
+    "student_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "n_rules": 2,
+  "n_parameters": 36,
+  "epochs_run": 200,
+  "best_val_loss": 0.11871688706534249,
+  "final_fou_width": 0.0,
+  "clean_test_fidelity": 0.9650685900155564,
+  "rollout_clean_return": 500.0
+}
