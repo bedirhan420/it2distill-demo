@@ -514,8 +514,9 @@ with tab_rules:
 
     st.subheader("Üyelik fonksiyonları")
     names = B["E"]["names"]
-    dims = [j for j in range(len(names.features)) if names.styles[j] != BINARY]
-    j = st.selectbox("Girdi", dims, format_func=lambda j: names.features[j])
+    dims = list(range(len(names.features)))
+    bd_m = binary_dims_of(B["model"])
+    j = st.selectbox("Girdi", dims, format_func=lambda j: names.features[j] + ("  (ikili · sigmoid kapı)" if j in bd_m else ""))
     c, sgm = (v.detach().numpy() for v in B["model"].fuzzify.mf.center_and_width())
     xs, xm = B["model"].x_std.detach().numpy(), B["model"].x_mean.detach().numpy()
     cr, sr = c[:, j] * xs[j] + xm[j], sgm[:, j] * xs[j]
@@ -527,16 +528,30 @@ with tab_rules:
     fig = make_subplots(specs=[[{"secondary_y": True}]])
     fig.add_histogram(x=data, nbinsx=80, marker_color="lightgray", name="eğitim verisi", opacity=0.6,
                       secondary_y=True)
-    for r in top:
-        fig.add_scatter(x=grid, y=np.exp(-0.5 * ((grid - cr[r]) / sr[r]) ** 2), name=f"Kural {r + 1}",
-                        secondary_y=False)
-    edges = B["splits"].train.obs[:, j]
-    for q in np.quantile(edges, [0.2, 0.4, 0.6, 0.8]):
-        fig.add_vline(x=q, line_dash="dot", line_color="gray")
+    if j in bd_m:                                            # ikili girdi: μ = sigmoid(a·(x_std − t))
+        mf = B["model"].fuzzify.mf
+        k = bd_m.index(j)
+        ga, gt = mf.gate_a.detach().numpy()[:, k], mf.gate_t.detach().numpy()[:, k]
+        grid = np.linspace(-0.25, 1.25, 300)
+        gstd = (grid - xm[j]) / xs[j]
+        for r in top:
+            yy = 1.0 / (1.0 + np.exp(-ga[r] * (gstd - gt[r])))
+            yön = "yere değiyor" if ga[r] > 0 else "yere değmiyor"
+            fig.add_scatter(x=grid, y=yy, name=f"Kural {r + 1} ({yön})", secondary_y=False)
+        fig.update_xaxes(tickvals=[0, 1], ticktext=["0 (temas yok)", "1 (temas var)"])
+        baslik = (f"{names.features[j]}: kural bazında sigmoid kapılar "
+                  f"(eğim > 0 → 'yere değiyor', eğim < 0 → 'yere değmiyor')")
+    else:
+        for r in top:
+            fig.add_scatter(x=grid, y=np.exp(-0.5 * ((grid - cr[r]) / sr[r]) ** 2), name=f"Kural {r + 1}",
+                            secondary_y=False)
+        edges = B["splits"].train.obs[:, j]
+        for q in np.quantile(edges, [0.2, 0.4, 0.6, 0.8]):
+            fig.add_vline(x=q, line_dash="dot", line_color="gray")
+        baslik = f"{names.features[j]}: kural bazında Gauss üyelikleri (noktalı çizgiler = dilsel terim sınırları)"
     fig.update_yaxes(title_text="üyelik derecesi μ", range=[0, 1.05], secondary_y=False)
     fig.update_yaxes(showticklabels=False, secondary_y=True)
-    fig.update_layout(title=f"{names.features[j]}: kural bazında Gauss üyelikleri "
-                            f"(noktalı çizgiler = dilsel terim sınırları)", height=420, xaxis_title=names.features[j])
+    fig.update_layout(title=baslik, height=420, xaxis_title=names.features[j])
     st.plotly_chart(fig, **WIDE)
 
 # =============================================================================================
